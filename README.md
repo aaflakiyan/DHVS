@@ -27,6 +27,10 @@ IBVS: "IBVS/command"
 PBVS: "PBVS/command"
 DHVS: "DHVS/command"
 
+Trying the package with different robots in both simulation and real world. 
+<img width="722" height="449" alt="image" src="https://github.com/user-attachments/assets/d28273e9-9319-4d39-b8f1-73edabf61480" />
+
+
 The Model-Based Tracker package improves the setup by providing the 3D positions of tracked models (battery module and bolt).
 
 ![tracker](https://github.com/aaflakiyan/HDVS/assets/48828461/40b8e254-9400-4d3b-960a-8af46830da85)
